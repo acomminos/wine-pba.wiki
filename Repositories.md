@@ -3,7 +3,8 @@
 These are community maintained: please reach out to the appropriate maintainers to request an update.
 
 ## Distribution specific repositories:
-* [Arch Linux (AUR)](https://aur.archlinux.org/packages/wine-staging-pba/)
+* [Arch Linux (AUR) - Stable Releases](https://aur.archlinux.org/packages/wine-staging-pba/)
+* [Arch Linux (AUR) - Git Versions](https://aur.archlinux.org/packages/wine-staging-pba-git/)
 * [Fedora (COPR)](https://copr.fedorainfracloud.org/coprs/espionage724/wine-patches-pba/)
 
 ## Lutris
