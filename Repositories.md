@@ -9,7 +9,7 @@ These are community maintained: please reach out to the appropriate maintainers 
 * [openSUSE OBS](https://build.opensuse.org/package/show/home%3Aahjolinna/wine%3Astaging-pba)
 
 ## Lutris
-[Lutris](lutris.net) currently has 2 wine-runners (winebuilds) available for Wine-PBA:
+[Lutris](lutris.net) currently has the following wine-runners (winebuilds) available for Wine-PBA:
 * pba-2.21 - based on the lastest commit for Staging 2.21.
 * pba-3.3 - currently based on Staging 3.3 with Wine-PBA [1bc7015](https://github.com/acomminos/wine-pba/commit/1bc7015ad8b1ef6807886248d3af2a5293df8b4e).
 * ge-3.6 - GloriousEggroll's build
