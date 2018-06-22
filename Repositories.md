@@ -14,4 +14,4 @@ These are community maintained: please reach out to the appropriate maintainers 
 * pba-3.3 - currently based on Staging 3.3 with Wine-PBA [1bc7015](https://github.com/acomminos/wine-pba/commit/1bc7015ad8b1ef6807886248d3af2a5293df8b4e).
 * ge-3.6 - GloriousEggroll's build
 * pba-3.9-firerat - Firerat Staging 3.9.
-* pba-3.10-firerat - Firerat Stagin 3.10
+* pba-3.10-firerat - Firerat Staging 3.10
