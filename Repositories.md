@@ -15,3 +15,6 @@ These are community maintained: please reach out to the appropriate maintainers 
 * ge-3.6 - GloriousEggroll's build
 * pba-3.9-firerat - Firerat Staging 3.9.
 * pba-3.10-firerat - Firerat Staging 3.10
+* pba-3.11-firerat - Firerat Staging 3.11
+* esync-3.12 - All in one build by TkG, includes PBA.
+* esync-3.13 - All in one build by TkG, includes PBA
